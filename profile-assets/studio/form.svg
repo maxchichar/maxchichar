@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="41" viewBox="0 0 144 41" role="img" aria-labelledby="title">
+  <title id="title">Contact form</title>
+  <defs><linearGradient id="surface" x2="1" y2="1"><stop stop-color="#33253f"/><stop offset=".65" stop-color="#241c2b"/><stop offset="1" stop-color="#1a1721"/></linearGradient></defs>
+  <rect x=".75" y=".75" width="142.5" height="39.5" rx="20.5" fill="url(#surface)" stroke="#7e668c"/>
+  <g transform="translate(12 12.5) scale(.66)" fill="none" stroke="#d6b5ef" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M4 4h16v13H9l-5 4zM8 9h8m-8 4h5"/></g>
+  <text x="36" y="25.5" font-family="Arial,sans-serif" font-size="14" font-weight="600" fill="#f6eefc">Contact form</text>
+</svg>

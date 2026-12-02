@@ -24,7 +24,8 @@ I work on AI infrastructure, retrieval-augmented generation and language model r
 
 <p align="center">
 <sub>AI-Native Software Engineering Fellow · Open-Source Developer</sub><br/>
-<a href="https://chibuezemaxwell.com">Portfolio</a> &nbsp;·&nbsp; <a href="https://chibuezemaxwell.com/research/beyond-the-next-token">Beyond the Next Token</a>
+<a href="https://chibuezemaxwell.com"><img src="./profile-assets/studio/portfolio.svg" width="110" alt="Portfolio"/></a>
+<a href="https://chibuezemaxwell.com/research/beyond-the-next-token"><img src="./profile-assets/studio/next-token.svg" width="214" alt="Beyond the Next Token"/></a>
 <br/><br/>
 <img src="https://komarev.com/ghpvc/?username=maxchichar&amp;color=blueviolet" alt="Profile views"/>
 </p>
@@ -40,25 +41,34 @@ I work on AI infrastructure, retrieval-augmented generation and language model r
       <img src="./profile-assets/studio/open-arbiter.svg" width="100%" alt=""/>
       <h3>Open Arbiter</h3>
       <p>Matches sealed bids from buyers and sellers and issues a signed receipt for each agreement.</p>
-      <a href="https://github.com/maxchichar/open-arbiter">View repository ↗</a>
+      <a href="https://github.com/maxchichar/open-arbiter"><img src="./profile-assets/studio/repository.svg" width="108" alt="View Open Arbiter repository"/></a>
     </td>
     <td width="33%" valign="top">
       <img src="./profile-assets/studio/repotrace.svg" width="100%" alt=""/>
       <h3>RepoTrace</h3>
       <p>Traces contributions across commits, files and merged pull requests in a public GitHub repository.</p>
-      <a href="https://github.com/maxchichar/repotrace">View repository ↗</a>
+      <a href="https://github.com/maxchichar/repotrace"><img src="./profile-assets/studio/repository.svg" width="108" alt="View RepoTrace repository"/></a>
     </td>
     <td width="33%" valign="top">
       <img src="./profile-assets/studio/infotrust.svg" width="100%" alt=""/>
       <h3>InfoTrust</h3>
       <p>Checks claims about Nigerian elections against official records from the electoral commission.</p>
-      <a href="https://infotrust.ng">Visit InfoTrust ↗</a>
+      <a href="https://infotrust.ng"><img src="./profile-assets/studio/visit-infotrust.svg" width="128" alt="Visit InfoTrust"/></a>
     </td>
   </tr>
 </table>
 
 <p align="center">
-<sub><a href="https://github.com/maxchichar/cluster-system">Cluster System</a> · <a href="https://github.com/maxchichar/Tovo">Tovo</a> · <a href="https://github.com/maxchichar/live_receipt">Live Receipt</a> · <a href="https://pypi.org/project/py-modu/">py-modu</a> · <a href="https://github.com/maxchichar/maxchichar-portfolio">Portfolio source</a> · <a href="https://github.com/maxchichar?tab=repositories">All repositories</a></sub>
+<a href="https://chibuezemaxwell.com/ask/"><img src="./profile-assets/studio/ask.svg" width="210" alt="Ask about Maxwell’s public work"/></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/maxchichar/cluster-system"><img src="./profile-assets/studio/cluster.svg" width="159" alt="Cluster System"/></a>
+<a href="https://github.com/maxchichar/Tovo"><img src="./profile-assets/studio/tovo.svg" width="84" alt="Tovo"/></a>
+<a href="https://github.com/maxchichar/live_receipt"><img src="./profile-assets/studio/live-receipt.svg" width="138" alt="Live Receipt"/></a>
+<a href="https://pypi.org/project/py-modu/"><img src="./profile-assets/studio/py-modu.svg" width="114" alt="py-modu"/></a>
+<a href="https://github.com/maxchichar/maxchichar-portfolio"><img src="./profile-assets/studio/portfolio-source.svg" width="161" alt="Portfolio source"/></a>
+<a href="https://github.com/maxchichar?tab=repositories"><img src="./profile-assets/studio/repos.svg" width="157" alt="All repositories"/></a>
 </p>
 
 <p align="center"><img src="./profile-assets/divider.svg" width="100%" height="3" alt=""/></p>
@@ -157,13 +167,18 @@ I work on AI infrastructure, retrieval-augmented generation and language model r
 </p>
 
 <p align="center">
-<a href="https://github.com/MAXCHICHAR">GitHub</a> &nbsp;·&nbsp; <a href="https://x.com/MAXCHICHAR">X</a> &nbsp;·&nbsp; <a href="https://chibuezemaxwell.com">Portfolio</a>
+<a href="https://chibuezemaxwell.com/contact"><img src="./profile-assets/studio/form.svg" width="144" alt="Contact form"/></a>
+<a href="mailto:hello@chibuezemaxwell.com"><img src="./profile-assets/studio/email.svg" width="153" alt="Email Maxwell"/></a>
+<a href="https://instagram.com/maxchichar"><img src="./profile-assets/studio/instagram.svg" width="124" alt="Instagram"/></a>
+<a href="https://github.com/MAXCHICHAR"><img src="./profile-assets/studio/github.svg" width="101" alt="GitHub"/></a>
+<a href="https://x.com/MAXCHICHAR"><img src="./profile-assets/studio/x.svg" width="62" alt="X"/></a>
+<a href="https://chibuezemaxwell.com"><img src="./profile-assets/studio/portfolio.svg" width="110" alt="Portfolio"/></a>
 </p>
 
 <p align="center"><img src="./profile-assets/divider.svg" width="100%" height="3" alt=""/></p>
 
 <p align="center">
-<a href="#top">Back to top ↑</a>
+<a href="#top"><img src="./profile-assets/studio/back.svg" width="132" alt="Back to top"/></a>
 </p>
 
 <p align="center">

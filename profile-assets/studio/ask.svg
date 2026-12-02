@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="42" viewBox="0 0 210 42" role="img" aria-labelledby="title">
+  <title id="title">Ask about my work</title>
+  <defs>
+    <linearGradient id="surface" x2="1" y2="1">
+      <stop stop-color="#382748"/><stop offset="1" stop-color="#191620"/>
+    </linearGradient>
+  </defs>
+  <rect x=".75" y=".75" width="208.5" height="40.5" rx="20.25" fill="url(#surface)" stroke="#8c649e"/>
+  <path d="M16 13h13a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-8l-5 4v-4a3 3 0 0 1-3-3v-8a3 3 0 0 1 3-3Z" fill="#5e4278" stroke="#dbbafa"/>
+  <path d="M18 18h9m-9 4h6" fill="none" stroke="#f3ddff" stroke-linecap="round"/>
+  <text x="44" y="26" fill="#f8f2ff" font-family="Arial, sans-serif" font-size="15" font-weight="600">Ask about my work</text>
+  <path d="m184 25 8-8m-8 0h8v8" fill="none" stroke="#cfadff" stroke-width="1.7"/>
+</svg>

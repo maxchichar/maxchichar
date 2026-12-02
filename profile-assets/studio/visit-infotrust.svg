@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="36" viewBox="0 0 128 36" role="img" aria-labelledby="title">
+  <title id="title">Visit InfoTrust</title>
+  <defs><linearGradient id="surface" x2="1" y2="1"><stop stop-color="#33253f"/><stop offset=".65" stop-color="#241c2b"/><stop offset="1" stop-color="#1a1721"/></linearGradient></defs>
+  <rect x=".75" y=".75" width="126.5" height="34.5" rx="18.0" fill="url(#surface)" stroke="#7e668c"/>
+  
+  <text x="13" y="23" font-family="Arial,sans-serif" font-size="14" font-weight="600" fill="#f6eefc">Visit InfoTrust ↗</text>
+</svg>
