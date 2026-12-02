@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="118" viewBox="0 0 240 118" role="img" aria-labelledby="title">
+  <title id="title">Open Arbiter</title>
+  <defs>
+    <radialGradient id="field"><stop stop-color="#392044"/><stop offset="1" stop-color="#15121e"/></radialGradient>
+    <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r=".8" fill="#c19ad3" opacity=".36"/></pattern>
+    <clipPath id="frame"><rect x=".5" y=".5" width="239" height="117" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)"><rect width="240" height="118" fill="url(#field)"/><rect width="240" height="118" fill="url(#grid)"/>
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M0 60h59m122 0h59M49 60l27-25h20m-47 25 27 25h20m48-50h21l26 25m-47 25h21l26-25" stroke="#9a70bc"/>
+    <path d="m120 23 33 18v38l-33 18-33-18V41z" fill="#39224d" stroke="#c797ef"/><path d="m120 32 25 14v28l-25 14-25-14V46z" stroke="#8a5ba5"/>
+    <path d="m109 60 8 8 16-18" stroke="#f1dcff" stroke-width="3"/></g></g>
+  <rect x=".5" y=".5" width="239" height="117" rx="12" fill="none" stroke="#634775"/>
+</svg>

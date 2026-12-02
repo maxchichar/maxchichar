@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="146" viewBox="0 0 428 146" role="img" aria-labelledby="title">
+  <title id="title">Chibueze Maxwell · Connect on LinkedIn</title>
+  <defs>
+    <linearGradient id="surface" x2="0.9" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#302442"/><stop offset=".54" stop-color="#1c1926"/><stop offset="1" stop-color="#13111b"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="426" height="144" rx="25" fill="url(#surface)" stroke="#70527e"/>
+  <rect x="24" y="23" width="63" height="63" rx="18" fill="#35223f" stroke="#9867ad"/>
+  <path d="M33 66V43l9 12 9-12v23m24-19c-2-3-5-4-8-4-7 0-11 5-11 12s4 12 11 12c3 0 6-1 8-4" fill="none" stroke="#ecd6fd" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Arial, sans-serif"><text x="106" y="49" font-size="24" font-weight="600" fill="#faf5ff">Chibueze Maxwell</text>
+  <text x="107" y="72" font-size="15" fill="#d7c3e6">AI systems engineer</text>
+  <path d="M24 103h89" stroke="#695276"/><text x="24" y="126" font-size="13" fill="#c6afda">@maxchichar</text>
+  <rect x="207" y="96" width="196" height="34" rx="17" fill="#e9d5ff"/>
+  <text x="221" y="118" font-size="15" font-weight="bold" fill="#291631">Connect on LinkedIn</text></g>
+  <path d="M380 117l8-8m-8 0h8v8" stroke="#442951" stroke-width="1.8" fill="none"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="118" viewBox="0 0 240 118" role="img" aria-labelledby="title">
+  <title id="title">Infotrust</title>
+  <defs>
+    <radialGradient id="field"><stop stop-color="#392044"/><stop offset="1" stop-color="#15121e"/></radialGradient>
+    <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r=".8" fill="#c19ad3" opacity=".36"/></pattern>
+    <clipPath id="frame"><rect x=".5" y=".5" width="239" height="117" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)"><rect width="240" height="118" fill="url(#field)"/><rect width="240" height="118" fill="url(#grid)"/>
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round"><g stroke="#76538c"><path d="M0 46h50l18 14h23m61 0h19l18-14h51M0 78h54l12-9h22m65 0h20l12 9h55"/></g>
+    <rect x="81" y="37" width="74" height="55" rx="6" stroke="#8353a3" fill="#21172e"/>
+    <rect x="90" y="29" width="73" height="55" rx="6" stroke="#d3a3f6" fill="#362245"/>
+    <path d="M101 43h42m-42 9h31m-31 9h21" stroke="#dcbbf2" stroke-width="2"/>
+    <circle cx="154" cy="76" r="14" fill="#5e3278" stroke="#dab6f0"/><path d="m147 76 5 5 9-10" stroke="#fff1ff" stroke-width="2.5"/></g></g>
+  <rect x=".5" y=".5" width="239" height="117" rx="12" fill="none" stroke="#634775"/>
+</svg>
